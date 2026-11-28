@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wichtelhaus-Fenster, 40 x 60 mm, Sperrholz 3 mm. Schwarze Linie = Schneiden (0.1 mm Haarlinie) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="42mm" height="62mm" viewBox="-1 -1 42 62">
+  <g id="Schneiden" fill="none" stroke="#000000" stroke-width="0.1" stroke-linejoin="round">
+    <!-- Aussenkontur, schief und gewellt -->
+    <path d="M0.8,1.2 Q8,-0.6 14,0.8 Q21,2 27,0.2 Q34,1.4 39.2,0.3 Q40.8,10 39.4,21 Q38.8,32 40.2,41 Q39,50 39.6,59.2 Q30,60.8 22,59.4 Q15,58.8 10,60.2 Q4,59 0.6,59.4 Q-0.4,48 0.8,39 Q1.6,30 0,20 Q1.4,10 0.8,1.2 Z"/>
+    <!-- Oben links -->
+    <path d="M4.6,4.8 Q11,3.4 18.4,4.6 Q17.6,16 18.5,27.6 Q11,28.9 4.2,27.9 Q5.4,16 4.6,4.8 Z"/>
+    <!-- Oben rechts -->
+    <path d="M22.4,4.3 Q29,5.4 35.6,4.2 Q36.9,16 35.4,28.2 Q28,27 22,28.4 Q23,16 22.4,4.3 Z"/>
+    <!-- Unten links -->
+    <path d="M4.4,32.2 Q11,31 18.6,32.4 Q17.8,44 18.3,55.4 Q11,56.7 4.6,55.4 Q3.5,44 4.4,32.2 Z"/>
+    <!-- Unten rechts -->
+    <path d="M22.3,32 Q29,33.2 35.7,31.6 Q36.9,44 35.4,55.8 Q29,54.9 22.6,56.2 Q23.3,44 22.3,32 Z"/>
+  </g>
+</svg>

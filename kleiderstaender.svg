@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wichtelhaus-Kleiderstaender zum Gartentisch, Sperrholz 3 mm, Kreuzverbindung (Halbueberblattung).
+     Teile: 1x Standteil mit Stange (36 x 80 mm), 1x Fusskreuz-Bogen (36 x 22 mm), 1x Hakenkreuz-Bogen (37 x 22 mm).
+     Aufgebaut: ca. 80 mm hoch. Unten gehen die Fuesse nach unten (4 Standfuesse),
+     oben schwingen die Haken nach oben.
+     Schwarze Linie = Schneiden (0.1 mm Haarlinie).
+     Burn-Korrektur 0.1 mm wie bei boxes.py: Schlitze 2.8 mm breit gezeichnet (Nennmass 3 mm),
+     Tiefe 3.9 / 4.1 mm gezeichnet (Nennmass 4 mm). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="82mm" height="88mm" viewBox="0 0 82 88">
+  <g id="Schneiden" fill="none" stroke="#000000" stroke-width="0.1" stroke-linejoin="round">
+
+    <!-- Standteil: oben Haken-Bogen, in der Mitte die Stange, unten Fuss-Bogen.
+         Schlitz oben von oben (Tiefe 4 mm), Schlitz unten von unten (Tiefe 4 mm). -->
+    <g id="Standteil" transform="translate(3,3)">
+      <path d="M0,0 Q8.3,12.9 16.6,13.9 L16.6,17.9 L19.4,17.9 L19.4,13.9 Q27.7,12.9 36,0 Q37.6,3.5 36,7 Q29.5,17.8 23,20.8 Q23.8,40 23,59.1 Q29.5,61.9 36,72 L36.2,80 L33.2,80 L33,75.7 Q26.2,66.9 19.4,66.1 L19.4,62.1 L16.6,62.1 L16.6,66.1 Q9.8,66.9 3,75.7 L2.8,80 L-0.2,80 L0,72 Q6.5,61.9 13,59.1 Q12.2,40 13,20.8 Q6.5,17.8 0,7 Q-1.6,3.5 0,0 Z"/>
+    </g>
+
+    <!-- Fusskreuz-Bogen: Schlitz von oben (Tiefe 4 mm), Bogen nach unten, 2 Standfuesse -->
+    <g id="Fusskreuz" transform="translate(44,3)">
+      <path d="M0,14 Q8.3,1.1 16.6,0.1 L16.6,3.9 L19.4,3.9 L19.4,0.1 Q27.7,1.1 36,14 L36.2,22 L33.2,22 L33,17.7 Q18,-1.7 3,17.7 L2.8,22 L-0.2,22 Z"/>
+    </g>
+
+    <!-- Hakenkreuz-Bogen: Schlitz von unten (Tiefe 4 mm), Enden schwingen nach oben -->
+    <g id="Hakenkreuz" transform="translate(44,34)">
+      <path d="M0,0 Q18,28 36,0 Q37.6,3.5 36,7 Q27.7,20.8 19.4,21.9 L19.4,18.1 L16.6,18.1 L16.6,21.9 Q8.3,20.8 0,7 Q-1.6,3.5 0,0 Z"/>
+    </g>
+
+  </g>
+</svg>
